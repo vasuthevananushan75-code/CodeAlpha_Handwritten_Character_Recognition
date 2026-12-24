@@ -1,0 +1,4 @@
+HANDWRITTEN CHARACTER RECOGNITION
+Test Accuracy: 94.10%
+Classes: A-Z
+Test Samples: 17760
